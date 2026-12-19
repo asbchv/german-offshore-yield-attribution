@@ -3,8 +3,12 @@
 **Why German offshore wind farms lose yield: wakes, grid or the wind?**
 An attribution study on open data, 2016–2025, with hourly data to October 2026.
 
-Status: release 1.0.0 (19 December 2026). The working paper has not undergone peer review. Code, result tables and figures for the paper
-*Attribution of offshore wind yield losses in the German Bight on open data, 2016–2026* (Subachev, December 2026).
+This repository contains the code, result tables and figures for the independent working paper by Aleksei Subachev. The paper has not undergone peer review.
+
+## How to cite
+
+- **Working paper (v1.0)** — Subachev, A. (2026). *Attribution of offshore wind yield losses in the German Bight on open data: wind variability, grid curtailment and inter-farm wakes, 2016–2026*. Zenodo. [10.5281/zenodo.25425028](https://doi.org/10.5281/zenodo.25425028)
+- **Software (v1.0.0, 19 December 2026)** — Subachev, A. (2026). *German Bight offshore wind yield attribution on open data, 2016–2026*. Zenodo. [10.5281/zenodo.25424859](https://doi.org/10.5281/zenodo.25424859)
 
 ## Scope
 Annual EEG feed-in covers 2016–2025. The hourly baseline covers 2017–2021; the hourly after-periods are

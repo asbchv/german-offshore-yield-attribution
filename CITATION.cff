@@ -9,6 +9,7 @@ authors:
     affiliation: "Independent Researcher, Germany"
 version: "1.0.0"
 date-released: "2026-12-19"
+doi: "10.5281/zenodo.25424859"
 license: MIT
 repository-code: "https://github.com/asbchv/german-offshore-yield-attribution"
 abstract: >-
@@ -20,3 +21,14 @@ keywords:
   - wake losses
   - curtailment
   - open data
+references:
+  - type: report
+    title: "Attribution of offshore wind yield losses in the German Bight on open data: wind variability, grid curtailment and inter-farm wakes, 2016–2026"
+    authors:
+      - family-names: Subachev
+        given-names: Aleksei
+        orcid: "https://orcid.org/0009-0003-9225-5165"
+    year: 2026
+    version: "1.0"
+    doi: "10.5281/zenodo.25425028"
+    notes: "Independent working paper, Zenodo. Not peer-reviewed."
