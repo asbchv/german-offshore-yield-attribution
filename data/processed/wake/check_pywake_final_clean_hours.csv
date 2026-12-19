@@ -1,0 +1,17 @@
+model,farm,hours,annual_loss_pct,sector_effect_5_11_pp
+Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,all after-period hours,3.362,-13.545
+Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,final clean hours of the target,5.417,-13.692
+Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,all after-period hours,1.922,-12.647
+Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,final clean hours of the target,2.752,-12.966
+Gaussian (Zong & Porte-Agel 2020),Amrumbank West,all after-period hours,3.023,-12.492
+Gaussian (Zong & Porte-Agel 2020),Amrumbank West,final clean hours of the target,4.912,-12.626
+Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,all after-period hours,1.778,-11.783
+Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,final clean hours of the target,2.563,-12.073
+"Jensen, k = 0.04",Amrumbank West,all after-period hours,2.979,-12.323
+"Jensen, k = 0.04",Amrumbank West,final clean hours of the target,4.863,-12.463
+"Jensen, k = 0.04",Nordsee Ost,all after-period hours,1.751,-11.856
+"Jensen, k = 0.04",Nordsee Ost,final clean hours of the target,2.578,-12.131
+TurbOPark (Nygaard 2022),Amrumbank West,all after-period hours,5.705,-20.063
+TurbOPark (Nygaard 2022),Amrumbank West,final clean hours of the target,8.829,-20.136
+TurbOPark (Nygaard 2022),Nordsee Ost,all after-period hours,2.695,-17.737
+TurbOPark (Nygaard 2022),Nordsee Ost,final clean hours of the target,3.703,-18.149

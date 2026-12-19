@@ -1,0 +1,9 @@
+min_hours_per_cell,farm,loss_pct,ci_low,ci_high
+5,Amrumbank West,5.5334,3.4393,7.6587
+5,Nordsee Ost,1.0138,0.1698,1.8731
+10,Amrumbank West,5.7739,3.5737,7.8871
+10,Nordsee Ost,1.0039,0.1583,1.8602
+20,Amrumbank West,5.6324,3.3916,7.7289
+20,Nordsee Ost,1.006,0.1657,1.8617
+30,Amrumbank West,5.6407,3.3502,7.7337
+30,Nordsee Ost,1.0177,0.1828,1.8766

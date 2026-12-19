@@ -1,0 +1,11 @@
+farm,sectors,after,draws,ci_low,ci_high,boot_median,share_below_zero
+Amrumbank West,main,pooled,1000,3.0331,7.9973,5.5804,
+Amrumbank West,core,pooled,1000,2.1244,4.8217,3.4536,
+Amrumbank West,main,2023-24,1000,3.857,8.8952,6.435,
+Amrumbank West,main,2026,1000,-1.4543,8.0148,3.1528,
+Amrumbank West,main,2026 minus 2023-24,1000,-8.2591,1.732,-3.3647,0.901
+Nordsee Ost,main,pooled,1000,0.2635,1.871,1.0387,
+Nordsee Ost,core,pooled,1000,0.198,1.4953,0.8541,
+Nordsee Ost,main,2023-24,1000,0.124,1.89,0.9545,
+Nordsee Ost,main,2026,1000,-0.3014,2.7806,1.0745,
+Nordsee Ost,main,2026 minus 2023-24,1000,-1.4197,1.8385,0.1085,0.442

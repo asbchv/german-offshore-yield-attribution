@@ -1,0 +1,7 @@
+case,exposure,turbines,n_exposed,n_control,gap_pct,ci_low_pct,ci_high_pct,median_gap_pct,p_perm,corr
+amrumbank_west,dist_km,80,27,27,-4.599,-10.234,1.487,-6.822,0.081,0.216
+amrumbank_west,upwind_w,80,27,27,-0.884,-6.073,5.301,-2.234,0.743,-0.174
+borkum_riffgrund_1,dist_km,78,26,26,-5.691,-9.397,-1.781,-7.041,0.007,0.332
+borkum_riffgrund_1,upwind_w,78,26,26,-3.268,-7.023,0.543,-5.187,0.122,-0.087
+trianel_borkum_1,dist_km,39,13,13,-5.291,-10.013,-0.508,-0.981,0.041,0.404
+trianel_borkum_1,upwind_w,39,13,13,-5.511,-10.785,-0.373,-3.836,0.032,-0.355

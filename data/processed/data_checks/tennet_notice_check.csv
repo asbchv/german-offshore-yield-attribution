@@ -1,0 +1,13 @@
+check,value
+rows in export,4272
+events (identifier without version number),4272
+events with more than one row,0
+highest version number,29
+cancelled rows,562
+withdrawn rows,47
+"rows on HelWin1, HelWin2, SylWin1",990
+of these used (not cancelled or withdrawn),857
+used rows with part of the capacity available,26
+used rows without start or end,0
+used rows with start or end in the repeated hour of the change to winter time,0
+location names on the three links not mapped to a farm,none (Butendiek not used)

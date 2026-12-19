@@ -1,0 +1,9 @@
+spec,farm,weights,loss_pct,ci_low,ci_high,wake_sector_energy_share
+Main (no TenneT filter),Amrumbank West,after-period hours (main),5.445,3.426,7.529,0.483
+Main (no TenneT filter),Amrumbank West,all hours 2017-2025 (climatological),5.637,3.641,7.759,0.492
+Main (no TenneT filter),Nordsee Ost,after-period hours (main),1.2,0.232,2.074,0.142
+Main (no TenneT filter),Nordsee Ost,all hours 2017-2025 (climatological),1.048,0.071,1.96,0.163
+TenneT: connections of the four farms available,Amrumbank West,after-period hours (main),5.533,3.439,7.659,0.482
+TenneT: connections of the four farms available,Amrumbank West,all hours 2017-2025 (climatological),5.679,3.574,7.826,0.491
+TenneT: connections of the four farms available,Nordsee Ost,after-period hours (main),1.014,0.17,1.873,0.142
+TenneT: connections of the four farms available,Nordsee Ost,all hours 2017-2025 (climatological),0.994,0.078,1.914,0.163

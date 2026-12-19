@@ -1,0 +1,11 @@
+farm,scenario,missing_energy_share,loss_pct,change_pp
+Amrumbank West,zero effect (main),0.0489,5.5334,-0.0
+Amrumbank West,-10 points,0.0489,6.0221,0.4888
+Amrumbank West,-20 points,0.0489,6.5109,0.9775
+Amrumbank West,+10 points,0.0489,5.0446,-0.4888
+Amrumbank West,same as the highest estimated speed bin of the sector,0.0489,5.4948,-0.0386
+Nordsee Ost,zero effect (main),0.0028,1.0138,-0.0
+Nordsee Ost,-10 points,0.0028,1.0422,0.0283
+Nordsee Ost,-20 points,0.0028,1.0705,0.0567
+Nordsee Ost,+10 points,0.0028,0.9855,-0.0283
+Nordsee Ost,same as the highest estimated speed bin of the sector,0.0028,1.0227,0.0089

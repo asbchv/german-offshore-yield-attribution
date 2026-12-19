@@ -1,0 +1,8 @@
+farm,turbines,capacity_mastr_mw,turbine_types,hub_height_m,rotor_m,first_commissioning,last_commissioning,lat_mean,lon_mean,capacity_operator_mw,grid_connection,era5_point_for_power_curve
+Amrumbank West,80,302.4,SWT-3.6-120,90.0,120.0,2015-04-12,2015-10-10,54.523,7.7066,302,HelWin2,54.5N 7.75E
+Butendiek,80,288.0,SWT-3.6-120,91.0,120.0,2015-02-04,2015-08-03,55.0165,7.7741,288,SylWin1,54.5N 7.75E
+DanTysk,80,302.4,SWT-3.6-120,88.0,120.0,2014-12-02,2015-03-26,55.1406,7.1997,288,SylWin1,55.25N 7.25E
+Kaskasi,38,342.0,SG 8.0-167 DD,107.5,167.0,2022-07-31,2022-12-15,54.4888,7.6913,342,HelWin2,54.5N 7.75E
+Meerwind Süd|Ost,80,302.4,SWT 3.6 - 120; SWT 3.6-120,89.0,120.0,2014-09-01,2015-02-17,54.3899,7.7012,288,HelWin1,54.5N 7.75E
+Nordsee Ost,48,295.2,6.2M,96.475,126.0,2014-11-21,2015-08-15,54.4442,7.6757,295,HelWin1,54.5N 7.75E
+Sandbank,72,302.4,SWT-4.0-130,94.62,130.0,2016-09-06,2017-01-25,55.2013,6.8522,288,SylWin1,55.25N 6.75E

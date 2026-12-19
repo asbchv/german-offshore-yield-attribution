@@ -1,0 +1,85 @@
+layout,model,farm,speed_bin,sector_effect_pp
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,3-5,-24.628
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,5-7,-20.958
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,7-9,-20.816
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,9-11,-19.508
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,11-13,-14.804
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,13-15,-5.216
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,15-17,-0.427
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,3-5,-23.624
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,5-7,-19.683
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,7-9,-17.538
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,9-11,-17.277
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,11-13,-16.163
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,13-15,-7.596
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,15-17,-0.529
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,3-5,-16.691
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,5-7,-14.23
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,7-9,-14.324
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,9-11,-13.014
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,11-13,-7.0
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,13-15,-0.937
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,15-17,-0.031
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,3-5,-16.776
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,5-7,-13.877
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,7-9,-12.414
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,9-11,-12.425
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,11-13,-10.873
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,13-15,-3.525
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,15-17,-0.13
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,3-5,-15.467
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,5-7,-13.185
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,7-9,-13.256
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,9-11,-11.968
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,11-13,-6.023
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,13-15,-0.602
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,15-17,-0.006
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,3-5,-15.556
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,5-7,-12.904
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,7-9,-11.594
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,9-11,-11.563
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,11-13,-9.883
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,13-15,-2.854
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,15-17,-0.067
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,3-5,-15.349
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,5-7,-12.847
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,7-9,-12.971
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,9-11,-11.89
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,11-13,-6.067
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,13-15,-0.774
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,15-17,-0.01
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,3-5,-15.865
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,5-7,-12.997
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,7-9,-11.672
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,9-11,-11.626
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,11-13,-9.526
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,13-15,-2.253
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,15-17,-0.019
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,3-5,-23.965
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,5-7,-20.38
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,7-9,-20.174
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,9-11,-18.964
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,11-13,-14.69
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,13-15,-5.487
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,15-17,-0.49
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,3-5,-23.737
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,5-7,-19.743
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,7-9,-17.615
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,9-11,-17.337
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,11-13,-16.192
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,13-15,-7.603
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,15-17,-0.529
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,3-5,-16.57
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,5-7,-14.105
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,7-9,-14.193
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,9-11,-12.946
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,11-13,-7.123
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,13-15,-1.017
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,15-17,-0.04
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,3-5,-16.807
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,5-7,-13.894
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,7-9,-12.435
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,9-11,-12.442
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,11-13,-10.88
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,13-15,-3.525
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,15-17,-0.13

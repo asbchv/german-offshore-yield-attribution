@@ -1,0 +1,9 @@
+farm,block_days,curves,draws,loss_pct,ci_low,ci_high
+Amrumbank West,1,fixed,2000,5.533,3.696,7.495
+Amrumbank West,3,fixed,2000,5.533,3.457,7.768
+Amrumbank West,7,fixed,2000,5.533,3.439,7.659
+Amrumbank West,14,fixed,2000,5.533,3.571,7.81
+Nordsee Ost,1,fixed,2000,1.014,0.285,1.765
+Nordsee Ost,3,fixed,2000,1.014,0.248,1.958
+Nordsee Ost,7,fixed,2000,1.014,0.17,1.873
+Nordsee Ost,14,fixed,2000,1.014,0.15,1.943

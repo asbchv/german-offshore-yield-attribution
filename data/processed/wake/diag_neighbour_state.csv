@@ -1,0 +1,8 @@
+spec,kaskasi_state,wake sectors,hours wake sectors,other sectors,hours other sectors,gap
+Main (no TenneT filter),Kaskasi output below 30% of expected,0.504,268,0.452,175,0.051
+Main (no TenneT filter),Kaskasi output 30-80% of expected,0.512,1130,0.675,708,-0.164
+Main (no TenneT filter),Kaskasi output at least 80% of expected,0.901,2361,1.11,1451,-0.209
+TenneT: all six farms and three links available,Kaskasi output below 30% of expected,0.515,238,0.451,164,0.064
+TenneT: all six farms and three links available,Kaskasi output 30-80% of expected,0.5,991,0.659,606,-0.159
+TenneT: all six farms and three links available,Kaskasi output at least 80% of expected,0.896,2108,1.071,1344,-0.175
+"Kaskasi cable outage reported (TenneT), HelWin2 up",reported outage,0.0,0,0.0,0,0.0

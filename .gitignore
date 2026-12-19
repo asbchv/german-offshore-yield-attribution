@@ -1,0 +1,25 @@
+# Data (raw and intermediate never go to Git)
+data/raw/**
+data/interim/**
+!data/**/.gitkeep
+
+# Third-party documents (vgbe report etc.)
+docs/references/**
+!docs/references/.gitkeep
+
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

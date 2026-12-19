@@ -1,0 +1,25 @@
+# Versions with which the published result tables were computed (Python 3.13).
+name: german-offshore-yield
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy=2.5.3
+  - pandas=3.0.5
+  - scipy=1.18.1
+  - matplotlib=3.11.2
+  - h5py
+  - pyarrow
+  - openpyxl
+  - xlrd
+  - duckdb
+  - statsmodels
+  - python-dotenv
+  - cdsapi
+  - requests
+  - pytest
+  - pip
+  - pip:
+      - open-mastr>=1.1.0
+      - entsoe-py
+      - py_wake==2.6.20

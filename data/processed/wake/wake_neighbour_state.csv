@@ -1,0 +1,4 @@
+kaskasi_state,wake sectors,other sectors,gap
+Kaskasi below 30% of expected,0.515,0.451,0.064
+Kaskasi 30-80%,0.5,0.659,-0.159
+Kaskasi at least 80%,0.896,1.071,-0.175

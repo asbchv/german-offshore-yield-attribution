@@ -1,0 +1,11 @@
+spec,farm,loss_pct,ci_low,ci_high,tri_5_11_pp,tri_lo,tri_hi,oos_2021_pp,without_2021,without_2021_low,without_2021_high,clean_after
+DanTysk: same 30 deg sector as Helgoland,DanTysk,0.6592,,,,,,,,,,
+Sandbank: same 30 deg sector as Helgoland,Sandbank,0.6208,,,,,,,,,,
+References on the common ERA5 cell (54.5N 7.75E),Amrumbank West,5.1736,2.5729,7.7589,-19.5005,-30.4327,-9.9796,18.7844,3.3646,0.8862,5.9953,0.4991
+References on the common ERA5 cell (54.5N 7.75E),Nordsee Ost,1.0691,-0.0699,2.1404,-9.0801,-19.9282,2.6313,-14.9728,1.3893,0.2177,2.572,0.4994
+References on their own ERA5 cells,Amrumbank West,5.5334,3.4393,7.6587,-19.0322,-25.6143,-12.7299,5.1677,4.812,2.6334,6.8543,0.5234
+References on their own ERA5 cells,Nordsee Ost,1.0138,0.1698,1.8731,-10.1077,-17.4876,-2.7849,-2.5334,1.0644,0.186,2.1358,0.5273
+Hours where both references see the Helgoland sector,Amrumbank West,5.5428,2.8257,8.1277,-21.0233,-32.07,-10.9407,15.8838,4.0002,1.1268,6.7533,0.2525
+Hours where both references see the Helgoland sector,Nordsee Ost,1.1309,-0.1241,2.3697,-8.0724,-19.3183,3.8549,-13.8399,1.5525,0.1245,2.8691,0.253
+Own cells and matching sectors,Amrumbank West,5.2442,3.0751,7.3692,-18.5446,-26.5585,-11.5214,7.2264,4.4324,2.2576,6.3429,0.2653
+Own cells and matching sectors,Nordsee Ost,1.1414,0.1064,2.2436,-10.4661,-18.3739,-1.123,-6.3558,1.3153,0.214,2.5973,0.2666

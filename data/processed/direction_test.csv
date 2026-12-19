@@ -1,0 +1,49 @@
+case,farm,sector_from_deg,change_pct,ci_low,ci_high,hours_pre,hours_post,total_change_pct
+kaskasi,Amrumbank West,0,0.3,-12.82,15.64,1004,474,-9.47
+kaskasi,Amrumbank West,30,7.41,-10.65,29.22,781,384,-9.47
+kaskasi,Amrumbank West,60,11.36,-5.02,29.99,1073,491,-9.47
+kaskasi,Amrumbank West,90,-2.48,-12.71,8.88,1670,638,-9.47
+kaskasi,Amrumbank West,120,-22.75,-29.36,-15.19,1524,478,-9.47
+kaskasi,Amrumbank West,150,-27.56,-35.22,-18.8,1403,505,-9.47
+kaskasi,Amrumbank West,180,-24.29,-33.85,-14.62,1430,471,-9.47
+kaskasi,Amrumbank West,210,-26.74,-35.43,-14.75,1863,707,-9.47
+kaskasi,Amrumbank West,240,-18.17,-28.07,-5.85,2338,808,-9.47
+kaskasi,Amrumbank West,270,-17.31,-24.96,-9.17,2585,811,-9.47
+kaskasi,Amrumbank West,300,-3.9,-13.67,6.35,2551,767,-9.47
+kaskasi,Amrumbank West,330,-5.86,-16.34,5.17,2126,513,-9.47
+kaskasi,Nordsee Ost,0,-24.54,-34.68,-13.46,1004,474,-17.34
+kaskasi,Nordsee Ost,30,-26.72,-42.16,-11.42,781,384,-17.34
+kaskasi,Nordsee Ost,60,-1.28,-18.41,18.6,1073,491,-17.34
+kaskasi,Nordsee Ost,90,-11.72,-23.17,-0.33,1670,638,-17.34
+kaskasi,Nordsee Ost,120,-24.6,-35.1,-15.29,1524,478,-17.34
+kaskasi,Nordsee Ost,150,-12.54,-22.94,-2.33,1403,505,-17.34
+kaskasi,Nordsee Ost,180,-7.83,-18.8,6.26,1430,471,-17.34
+kaskasi,Nordsee Ost,210,-7.78,-20.28,4.18,1863,707,-17.34
+kaskasi,Nordsee Ost,240,-7.08,-20.1,6.57,2338,808,-17.34
+kaskasi,Nordsee Ost,270,-18.01,-28.42,-4.9,2585,811,-17.34
+kaskasi,Nordsee Ost,300,-11.55,-20.44,-0.73,2551,767,-17.34
+kaskasi,Nordsee Ost,330,-26.26,-38.06,-16.0,2126,513,-17.34
+borkum,Borkum Riffgrund 1,0,-36.47,-44.32,-25.65,243,1261,-13.33
+borkum,Borkum Riffgrund 1,30,-24.46,-32.52,-16.16,175,969,-13.33
+borkum,Borkum Riffgrund 1,60,-13.63,-22.27,-2.71,332,1116,-13.33
+borkum,Borkum Riffgrund 1,90,-15.94,-23.97,-7.37,472,1234,-13.33
+borkum,Borkum Riffgrund 1,120,-13.71,-21.6,-5.88,490,1053,-13.33
+borkum,Borkum Riffgrund 1,150,-16.68,-24.11,-8.18,441,852,-13.33
+borkum,Borkum Riffgrund 1,180,-25.41,-32.83,-19.57,419,1071,-13.33
+borkum,Borkum Riffgrund 1,210,-34.42,-40.35,-28.97,636,1696,-13.33
+borkum,Borkum Riffgrund 1,240,-28.52,-32.78,-23.55,705,1918,-13.33
+borkum,Borkum Riffgrund 1,270,-21.69,-26.15,-16.29,825,1873,-13.33
+borkum,Borkum Riffgrund 1,300,-10.04,-17.03,-2.67,707,1741,-13.33
+borkum,Borkum Riffgrund 1,330,-23.99,-30.76,-16.6,507,1483,-13.33
+borkum_short_pre,Borkum Riffgrund 1,0,-28.58,-38.83,-18.95,168,1261,-11.25
+borkum_short_pre,Borkum Riffgrund 1,30,-18.32,-30.25,-5.99,91,969,-11.25
+borkum_short_pre,Borkum Riffgrund 1,60,-10.82,-21.02,1.59,214,1116,-11.25
+borkum_short_pre,Borkum Riffgrund 1,90,-5.78,-15.97,6.64,234,1234,-11.25
+borkum_short_pre,Borkum Riffgrund 1,120,-9.47,-19.24,1.53,274,1053,-11.25
+borkum_short_pre,Borkum Riffgrund 1,150,-3.86,-14.14,9.31,175,852,-11.25
+borkum_short_pre,Borkum Riffgrund 1,180,-17.91,-25.02,-9.82,184,1071,-11.25
+borkum_short_pre,Borkum Riffgrund 1,210,-31.24,-37.96,-23.36,269,1696,-11.25
+borkum_short_pre,Borkum Riffgrund 1,240,-25.79,-31.69,-19.57,280,1918,-11.25
+borkum_short_pre,Borkum Riffgrund 1,270,-23.89,-31.79,-17.1,359,1873,-11.25
+borkum_short_pre,Borkum Riffgrund 1,300,-16.69,-25.21,-6.35,244,1741,-11.25
+borkum_short_pre,Borkum Riffgrund 1,330,-21.99,-29.08,-15.33,335,1483,-11.25

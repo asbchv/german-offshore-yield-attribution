@@ -1,0 +1,53 @@
+TI,model,farm,hours,annual_loss_pct,sector_effect_5_11_pp
+0.04,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,all after-period hours,3.885,-15.176
+0.04,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,clean hours of the target farm,6.07,-15.232
+0.04,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,all after-period hours,2.153,-13.681
+0.04,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,clean hours of the target farm,2.976,-13.875
+0.04,"Jensen, k = 0.04",Amrumbank West,all after-period hours,3.024,-12.463
+0.04,"Jensen, k = 0.04",Amrumbank West,clean hours of the target farm,4.798,-12.537
+0.04,"Jensen, k = 0.04",Nordsee Ost,all after-period hours,1.773,-11.861
+0.04,"Jensen, k = 0.04",Nordsee Ost,clean hours of the target farm,2.556,-12.034
+0.04,TurbOPark (Nygaard 2022),Amrumbank West,all after-period hours,5.965,-20.631
+0.04,TurbOPark (Nygaard 2022),Amrumbank West,clean hours of the target farm,8.988,-20.561
+0.04,TurbOPark (Nygaard 2022),Nordsee Ost,all after-period hours,2.756,-18.073
+0.04,TurbOPark (Nygaard 2022),Nordsee Ost,clean hours of the target farm,3.723,-18.367
+0.06,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,all after-period hours,3.362,-13.545
+0.06,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,clean hours of the target farm,5.272,-13.604
+0.06,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,all after-period hours,1.922,-12.647
+0.06,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,clean hours of the target farm,2.71,-12.843
+0.06,Gaussian (Zong & Porte-Agel 2020),Amrumbank West,all after-period hours,3.023,-12.492
+0.06,Gaussian (Zong & Porte-Agel 2020),Amrumbank West,clean hours of the target farm,4.775,-12.543
+0.06,Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,all after-period hours,1.778,-11.783
+0.06,Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,clean hours of the target farm,2.521,-11.961
+0.06,"Jensen, k = 0.04",Amrumbank West,all after-period hours,2.979,-12.323
+0.06,"Jensen, k = 0.04",Amrumbank West,clean hours of the target farm,4.729,-12.401
+0.06,"Jensen, k = 0.04",Nordsee Ost,all after-period hours,1.751,-11.856
+0.06,"Jensen, k = 0.04",Nordsee Ost,clean hours of the target farm,2.536,-12.03
+0.06,TurbOPark (Nygaard 2022),Amrumbank West,all after-period hours,5.705,-20.063
+0.06,TurbOPark (Nygaard 2022),Amrumbank West,clean hours of the target farm,8.639,-20.013
+0.06,TurbOPark (Nygaard 2022),Nordsee Ost,all after-period hours,2.695,-17.737
+0.06,TurbOPark (Nygaard 2022),Nordsee Ost,clean hours of the target farm,3.676,-18.027
+0.08,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,all after-period hours,2.964,-12.153
+0.08,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,clean hours of the target farm,4.656,-12.223
+0.08,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,all after-period hours,1.728,-11.738
+0.08,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,clean hours of the target farm,2.477,-11.931
+0.08,"Jensen, k = 0.04",Amrumbank West,all after-period hours,2.917,-12.141
+0.08,"Jensen, k = 0.04",Amrumbank West,clean hours of the target farm,4.637,-12.227
+0.08,"Jensen, k = 0.04",Nordsee Ost,all after-period hours,1.723,-11.833
+0.08,"Jensen, k = 0.04",Nordsee Ost,clean hours of the target farm,2.511,-12.014
+0.08,TurbOPark (Nygaard 2022),Amrumbank West,all after-period hours,5.393,-19.368
+0.08,TurbOPark (Nygaard 2022),Amrumbank West,clean hours of the target farm,8.211,-19.339
+0.08,TurbOPark (Nygaard 2022),Nordsee Ost,all after-period hours,2.615,-17.321
+0.08,TurbOPark (Nygaard 2022),Nordsee Ost,clean hours of the target farm,3.605,-17.605
+0.1,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,all after-period hours,2.638,-10.93
+0.1,Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,clean hours of the target farm,4.148,-11.012
+0.1,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,all after-period hours,1.562,-10.909
+0.1,Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,clean hours of the target farm,2.271,-11.1
+0.1,"Jensen, k = 0.04",Amrumbank West,all after-period hours,2.842,-11.919
+0.1,"Jensen, k = 0.04",Amrumbank West,clean hours of the target farm,4.525,-12.014
+0.1,"Jensen, k = 0.04",Nordsee Ost,all after-period hours,1.688,-11.782
+0.1,"Jensen, k = 0.04",Nordsee Ost,clean hours of the target farm,2.48,-11.975
+0.1,TurbOPark (Nygaard 2022),Amrumbank West,all after-period hours,5.056,-18.576
+0.1,TurbOPark (Nygaard 2022),Amrumbank West,clean hours of the target farm,7.738,-18.57
+0.1,TurbOPark (Nygaard 2022),Nordsee Ost,all after-period hours,2.52,-16.854
+0.1,TurbOPark (Nygaard 2022),Nordsee Ost,clean hours of the target farm,3.515,-17.133

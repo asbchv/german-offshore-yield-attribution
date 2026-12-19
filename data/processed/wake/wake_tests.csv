@@ -1,0 +1,11 @@
+farm,test,tri_pp,lo,hi
+Amrumbank West,main 5-11 m/s,-19.032,-25.53,-12.565
+Amrumbank West,placebo 2017-18 vs 2020-21,-0.71,-9.208,7.36
+Amrumbank West,"placebo date 2019, out-of-sample baseline",-2.267,-9.233,4.908
+Amrumbank West,"placebo date 2020, out-of-sample baseline",-0.179,-8.011,7.246
+Amrumbank West,"placebo date 2021, out-of-sample baseline",5.168,-3.906,15.45
+Nordsee Ost,main 5-11 m/s,-10.108,-17.672,-2.697
+Nordsee Ost,placebo 2017-18 vs 2020-21,0.061,-11.985,13.016
+Nordsee Ost,"placebo date 2019, out-of-sample baseline",1.497,-9.794,13.113
+Nordsee Ost,"placebo date 2020, out-of-sample baseline",0.734,-11.946,13.974
+Nordsee Ost,"placebo date 2021, out-of-sample baseline",-2.533,-12.396,7.561

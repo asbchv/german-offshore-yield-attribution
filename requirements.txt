@@ -1,0 +1,5 @@
+# Minimal environment for the unit tests and for checks on the published tables.
+# For the full pipeline use environment.yml.
+numpy
+pandas
+pytest

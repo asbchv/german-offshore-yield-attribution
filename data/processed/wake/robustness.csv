@@ -1,0 +1,41 @@
+check,farm,loss_pct,ci_low,ci_high
+Main specification,Amrumbank West,5.533,3.37,7.678
+Main specification,Nordsee Ost,1.014,0.214,1.835
+Data rule threshold 30%,Amrumbank West,5.396,3.27,7.636
+Data rule threshold 30%,Nordsee Ost,1.044,0.203,1.919
+Data rule threshold 40%,Amrumbank West,5.248,3.138,7.423
+Data rule threshold 40%,Nordsee Ost,0.998,0.205,1.837
+Data rule threshold 60%,Amrumbank West,5.871,3.659,7.984
+Data rule threshold 60%,Nordsee Ost,1.035,0.251,1.885
+Data rule threshold 70%,Amrumbank West,5.716,3.575,7.735
+Data rule threshold 70%,Nordsee Ost,1.152,0.348,2.032
+Data rule on DanTysk and Sandbank only,Amrumbank West,5.832,3.719,7.874
+Data rule on DanTysk and Sandbank only,Nordsee Ost,0.898,0.121,1.725
+Official flags and negative prices only (no data rule),Amrumbank West,6.238,3.68,8.457
+Official flags and negative prices only (no data rule),Nordsee Ost,1.05,0.196,1.922
+No curtailment filter (negative prices only),Amrumbank West,4.357,2.241,6.517
+No curtailment filter (negative prices only),Nordsee Ost,0.597,-0.205,1.39
+"Data rule only, same in all periods",Amrumbank West,4.973,3.395,6.776
+"Data rule only, same in all periods",Nordsee Ost,0.671,-0.102,1.405
+Official redispatch hours also dropped from the fit,Amrumbank West,5.533,3.37,7.678
+Official redispatch hours also dropped from the fit,Nordsee Ost,1.014,0.214,1.835
+Official redispatch hours and farm outages dropped from the fit,Amrumbank West,5.435,3.297,7.626
+Official redispatch hours and farm outages dropped from the fit,Nordsee Ost,0.993,0.195,1.819
+Control DanTysk only,Amrumbank West,6.284,4.081,8.345
+Control DanTysk only,Nordsee Ost,0.845,-0.024,1.697
+Control Sandbank only,Amrumbank West,4.783,2.445,7.17
+Control Sandbank only,Nordsee Ost,1.183,0.323,2.057
+No control farms (target only),Amrumbank West,6.075,4.106,8.093
+No control farms (target only),Nordsee Ost,0.938,0.203,1.76
+Same calendar months (Jan-Oct) in all periods,Amrumbank West,6.211,3.885,8.399
+Same calendar months (Jan-Oct) in all periods,Nordsee Ost,0.971,0.208,1.818
+Baseline without 2017,Amrumbank West,5.37,2.899,7.842
+Baseline without 2017,Nordsee Ost,1.01,0.089,2.001
+Baseline without 2018,Amrumbank West,5.855,3.381,8.16
+Baseline without 2018,Nordsee Ost,0.923,0.003,1.897
+Baseline without 2019,Amrumbank West,5.499,3.197,7.951
+Baseline without 2019,Nordsee Ost,1.094,0.259,2.065
+Baseline without 2020,Amrumbank West,6.214,4.153,8.231
+Baseline without 2020,Nordsee Ost,0.952,0.24,1.667
+Baseline without 2021,Amrumbank West,4.812,2.64,6.84
+Baseline without 2021,Nordsee Ost,1.064,0.201,2.18

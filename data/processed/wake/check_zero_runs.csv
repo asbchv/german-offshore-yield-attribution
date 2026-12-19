@@ -1,0 +1,25 @@
+variant,farm,loss_pct,ci_low,ci_high,tri_5_11_pp,clean_before,clean_after,zero_hours_gap_in_main,zero_hours_kept_here
+A: all zeros kept,Amrumbank West,5.2602,3.1586,7.4594,-17.7858,0.7782,0.5386,,
+A: all zeros kept,Amrumbank West (zero hours),,,,,,,14679.0,14679.0
+A: all zeros kept,Nordsee Ost,1.0115,0.156,1.9062,-9.5767,0.7731,0.5371,,
+A: all zeros kept,Nordsee Ost (zero hours),,,,,,,8849.0,8849.0
+A: all zeros kept,DanTysk (zero hours),,,,,,,13452.0,13452.0
+A: all zeros kept,Sandbank (zero hours),,,,,,,9841.0,9841.0
+B: zero runs >= 72 h are gaps (main),Amrumbank West,5.5334,3.4393,7.6587,-19.0322,0.778,0.5234,,
+B: zero runs >= 72 h are gaps (main),Amrumbank West (zero hours),,,,,,,14679.0,0.0
+B: zero runs >= 72 h are gaps (main),Nordsee Ost,1.0138,0.1698,1.8731,-10.1077,0.773,0.5273,,
+B: zero runs >= 72 h are gaps (main),Nordsee Ost (zero hours),,,,,,,8849.0,0.0
+B: zero runs >= 72 h are gaps (main),DanTysk (zero hours),,,,,,,13452.0,0.0
+B: zero runs >= 72 h are gaps (main),Sandbank (zero hours),,,,,,,9841.0,0.0
+C: zero runs >= 168 h are gaps,Amrumbank West,5.3104,3.219,7.4695,-18.1547,0.7782,0.5239,,
+C: zero runs >= 168 h are gaps,Amrumbank West (zero hours),,,,,,,14679.0,665.0
+C: zero runs >= 168 h are gaps,Nordsee Ost,1.0677,0.2064,1.9706,-10.2382,0.7731,0.5324,,
+C: zero runs >= 168 h are gaps,Nordsee Ost (zero hours),,,,,,,8849.0,1128.0
+C: zero runs >= 168 h are gaps,DanTysk (zero hours),,,,,,,13452.0,1481.0
+C: zero runs >= 168 h are gaps,Sandbank (zero hours),,,,,,,9841.0,949.0
+D: zero runs >= 72 h are gaps unless TenneT reports an outage,Amrumbank West,5.3361,3.2546,7.4992,-18.26,0.7781,0.5247,,
+D: zero runs >= 72 h are gaps unless TenneT reports an outage,Amrumbank West (zero hours),,,,,,,14679.0,5244.0
+D: zero runs >= 72 h are gaps unless TenneT reports an outage,Nordsee Ost,1.0241,0.1784,1.8823,-10.2283,0.773,0.5277,,
+D: zero runs >= 72 h are gaps unless TenneT reports an outage,Nordsee Ost (zero hours),,,,,,,8849.0,4263.0
+D: zero runs >= 72 h are gaps unless TenneT reports an outage,DanTysk (zero hours),,,,,,,13452.0,2418.0
+D: zero runs >= 72 h are gaps unless TenneT reports an outage,Sandbank (zero hours),,,,,,,9841.0,2623.0

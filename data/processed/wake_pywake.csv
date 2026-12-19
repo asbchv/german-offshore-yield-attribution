@@ -1,0 +1,25 @@
+layout,model,farm,sectors,annual_loss_pct,loss_in_wake_sectors_pct,sector_effect_5_11_pp,wake_sector_share_of_energy
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,main,5.705,11.207,-20.063,0.492
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Amrumbank West,core,5.705,14.259,-23.334,0.25
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,main,2.695,14.255,-17.737,0.125
+"AW, NO, Kaskasi",TurbOPark (Nygaard 2022),Nordsee Ost,core,2.695,15.665,-19.404,0.095
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,main,3.362,6.614,-13.545,0.493
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,core,3.362,8.715,-16.341,0.253
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,main,1.922,9.899,-12.647,0.135
+"AW, NO, Kaskasi",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,core,1.922,11.033,-13.949,0.104
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,main,3.023,5.943,-12.492,0.493
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Amrumbank West,core,3.023,7.804,-15.026,0.253
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,main,1.778,9.09,-11.783,0.135
+"AW, NO, Kaskasi",Gaussian (Zong & Porte-Agel 2020),Nordsee Ost,core,1.778,10.101,-12.939,0.104
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,main,2.979,5.854,-12.323,0.496
+"AW, NO, Kaskasi","Jensen, k = 0.04",Amrumbank West,core,2.979,7.87,-15.105,0.255
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,main,1.751,8.921,-11.856,0.135
+"AW, NO, Kaskasi","Jensen, k = 0.04",Nordsee Ost,core,1.751,9.847,-12.904,0.105
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,main,5.564,10.984,-19.485,0.489
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Amrumbank West,core,5.564,13.889,-22.426,0.245
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,main,2.819,14.29,-17.803,0.13
+"AW, NO, Kaskasi, Meerwind",TurbOPark (Nygaard 2022),Nordsee Ost,core,2.819,15.665,-19.404,0.1
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,main,3.352,6.607,-13.451,0.492
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Amrumbank West,core,3.352,8.72,-16.224,0.252
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,main,1.961,9.909,-12.665,0.137
+"AW, NO, Kaskasi, Meerwind",Gaussian (Niayifar & Porte-Agel 2016),Nordsee Ost,core,1.961,11.033,-13.949,0.106

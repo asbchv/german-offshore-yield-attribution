@@ -1,0 +1,9 @@
+farm,sectors,after,gwh,gwh_low,gwh_high,value_eur_m,value_low_eur_m,value_high_eur_m
+Amrumbank West,main,2023-24 + 2026,62.453,38.902,86.659,4.793,2.985,6.651
+Amrumbank West,main,2023-24,72.42,46.07,100.192,5.558,3.536,7.689
+Amrumbank West,main,2026,36.881,-6.728,77.822,2.83,-0.516,5.972
+Amrumbank West,core,2023-24 + 2026,38.175,25.557,51.233,2.93,1.961,3.932
+Nordsee Ost,main,2023-24 + 2026,9.346,1.973,17.339,0.717,0.151,1.331
+Nordsee Ost,main,2023-24,8.732,0.608,17.798,0.67,0.047,1.366
+Nordsee Ost,main,2026,9.06,-2.179,21.763,0.695,-0.167,1.67
+Nordsee Ost,core,2023-24 + 2026,7.708,1.823,13.897,0.592,0.14,1.066

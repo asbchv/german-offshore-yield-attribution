@@ -1,0 +1,25 @@
+spec,farm,sectors,after,loss_pct,ci_low,ci_high,clean_before,clean_after
+Main (no TenneT filter),Amrumbank West,main,2023-24 + 2026,5.445,3.426,7.529,0.912,0.592
+Main (no TenneT filter),Amrumbank West,main,2023-24,6.188,3.886,8.615,0.912,0.582
+Main (no TenneT filter),Amrumbank West,main,2026,3.02,-0.591,6.804,0.912,0.615
+Main (no TenneT filter),Amrumbank West,core,2023-24 + 2026,3.218,2.091,4.506,0.912,0.592
+Main (no TenneT filter),Nordsee Ost,main,2023-24 + 2026,1.2,0.232,2.074,0.92,0.596
+Main (no TenneT filter),Nordsee Ost,main,2023-24,1.163,-0.002,2.064,0.92,0.604
+Main (no TenneT filter),Nordsee Ost,main,2026,0.997,-0.233,2.371,0.92,0.576
+Main (no TenneT filter),Nordsee Ost,core,2023-24 + 2026,0.67,0.006,1.31,0.92,0.596
+TenneT: connections of the four farms available,Amrumbank West,main,2023-24 + 2026,5.533,3.439,7.659,0.778,0.523
+TenneT: connections of the four farms available,Amrumbank West,main,2023-24,6.314,4.026,8.707,0.778,0.501
+TenneT: connections of the four farms available,Amrumbank West,main,2026,3.393,-0.513,7.182,0.778,0.575
+TenneT: connections of the four farms available,Amrumbank West,core,2023-24 + 2026,3.382,2.257,4.527,0.778,0.523
+TenneT: connections of the four farms available,Nordsee Ost,main,2023-24 + 2026,1.014,0.17,1.873,0.773,0.527
+TenneT: connections of the four farms available,Nordsee Ost,main,2023-24,0.928,0.088,1.895,0.773,0.524
+TenneT: connections of the four farms available,Nordsee Ost,main,2026,1.031,-0.261,2.503,0.773,0.536
+TenneT: connections of the four farms available,Nordsee Ost,core,2023-24 + 2026,0.836,0.147,1.508,0.773,0.527
+TenneT: all six farms and three links available,Amrumbank West,main,2023-24 + 2026,5.539,3.444,7.66,0.777,0.523
+TenneT: all six farms and three links available,Amrumbank West,main,2023-24,6.319,4.027,8.71,0.777,0.501
+TenneT: all six farms and three links available,Amrumbank West,main,2026,3.4,-0.499,7.184,0.777,0.575
+TenneT: all six farms and three links available,Amrumbank West,core,2023-24 + 2026,3.388,2.258,4.532,0.777,0.523
+TenneT: all six farms and three links available,Nordsee Ost,main,2023-24 + 2026,1.011,0.167,1.864,0.772,0.527
+TenneT: all six farms and three links available,Nordsee Ost,main,2023-24,0.925,0.08,1.891,0.772,0.524
+TenneT: all six farms and three links available,Nordsee Ost,main,2026,1.028,-0.261,2.5,0.772,0.536
+TenneT: all six farms and three links available,Nordsee Ost,core,2023-24 + 2026,0.834,0.144,1.506,0.772,0.527

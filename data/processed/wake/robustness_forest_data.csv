@@ -1,0 +1,55 @@
+group,label,farm,est,lo,hi
+Main,Main specification,Amrumbank West,5.533,3.447,7.678
+Sample,After = 2023-24 only,Amrumbank West,6.314,4.017,8.735
+Sample,After = 2026 only,Amrumbank West,3.393,-0.619,7.16
+Sectors,Core wake sectors only,Amrumbank West,3.382,2.264,4.539
+Weather and outages,References on Helgoland wind,Amrumbank West,5.174,2.573,7.759
+Weather and outages,No TenneT outage filter,Amrumbank West,5.445,3.426,7.529
+Curtailment filter,Data rule at 30%,Amrumbank West,5.396,3.27,7.636
+Curtailment filter,Data rule at 70%,Amrumbank West,5.716,3.575,7.735
+Curtailment filter,Data rule on controls only,Amrumbank West,5.832,3.719,7.874
+Curtailment filter,Official flags only,Amrumbank West,6.238,3.68,8.457
+Curtailment filter,No curtailment filter,Amrumbank West,4.357,2.241,6.517
+Curtailment filter,"Data rule only, all periods",Amrumbank West,4.973,3.395,6.776
+Curtailment filter,Official flags also out of the fit,Amrumbank West,5.533,3.37,7.678
+Controls,Control: DanTysk only,Amrumbank West,6.284,4.081,8.345
+Controls,Control: Sandbank only,Amrumbank West,4.783,2.445,7.17
+Controls,No control farms,Amrumbank West,6.075,4.106,8.093
+Baseline and weights,"Jan-Oct only, all periods",Amrumbank West,6.211,3.885,8.399
+Baseline and weights,Baseline without 2017,Amrumbank West,5.37,2.899,7.842
+Baseline and weights,Baseline without 2018,Amrumbank West,5.855,3.381,8.16
+Baseline and weights,Baseline without 2019,Amrumbank West,5.499,3.197,7.951
+Baseline and weights,Baseline without 2020,Amrumbank West,6.214,4.153,8.231
+Baseline and weights,Baseline without 2021,Amrumbank West,4.812,2.64,6.84
+Baseline and weights,Weights from 2017-2025 climate,Amrumbank West,5.679,3.574,7.826
+PyWake,Model: Gaussian (Niayifar),Amrumbank West,3.362,,
+PyWake,Model: Gaussian (Zong),Amrumbank West,3.023,,
+PyWake,"Model: Jensen, k = 0.04",Amrumbank West,2.979,,
+PyWake,Model: TurbOPark,Amrumbank West,5.705,,
+Main,Main specification,Nordsee Ost,1.014,0.214,1.881
+Sample,After = 2023-24 only,Nordsee Ost,0.928,0.065,1.892
+Sample,After = 2026 only,Nordsee Ost,1.031,-0.248,2.477
+Sectors,Core wake sectors only,Nordsee Ost,0.836,0.198,1.507
+Weather and outages,References on Helgoland wind,Nordsee Ost,1.069,-0.07,2.14
+Weather and outages,No TenneT outage filter,Nordsee Ost,1.2,0.232,2.074
+Curtailment filter,Data rule at 30%,Nordsee Ost,1.044,0.203,1.919
+Curtailment filter,Data rule at 70%,Nordsee Ost,1.152,0.348,2.032
+Curtailment filter,Data rule on controls only,Nordsee Ost,0.898,0.121,1.725
+Curtailment filter,Official flags only,Nordsee Ost,1.05,0.196,1.922
+Curtailment filter,No curtailment filter,Nordsee Ost,0.597,-0.205,1.39
+Curtailment filter,"Data rule only, all periods",Nordsee Ost,0.671,-0.102,1.405
+Curtailment filter,Official flags also out of the fit,Nordsee Ost,1.014,0.214,1.835
+Controls,Control: DanTysk only,Nordsee Ost,0.845,-0.024,1.697
+Controls,Control: Sandbank only,Nordsee Ost,1.183,0.323,2.057
+Controls,No control farms,Nordsee Ost,0.938,0.203,1.76
+Baseline and weights,"Jan-Oct only, all periods",Nordsee Ost,0.971,0.208,1.818
+Baseline and weights,Baseline without 2017,Nordsee Ost,1.01,0.089,2.001
+Baseline and weights,Baseline without 2018,Nordsee Ost,0.923,0.003,1.897
+Baseline and weights,Baseline without 2019,Nordsee Ost,1.094,0.259,2.065
+Baseline and weights,Baseline without 2020,Nordsee Ost,0.952,0.24,1.667
+Baseline and weights,Baseline without 2021,Nordsee Ost,1.064,0.201,2.18
+Baseline and weights,Weights from 2017-2025 climate,Nordsee Ost,0.994,0.078,1.914
+PyWake,Model: Gaussian (Niayifar),Nordsee Ost,1.922,,
+PyWake,Model: Gaussian (Zong),Nordsee Ost,1.778,,
+PyWake,"Model: Jensen, k = 0.04",Nordsee Ost,1.751,,
+PyWake,Model: TurbOPark,Nordsee Ost,2.695,,

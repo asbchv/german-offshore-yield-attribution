@@ -1,0 +1,5 @@
+model,wake_deficit,superposition,turbulence,blockage
+TurbOPark (Nygaard 2022),TurboGaussianDeficit,SquaredSum,none,none
+Gaussian (Niayifar & Porte-Agel 2016),NiayifarGaussianDeficit,LinearSum,CrespoHernandez,none
+Gaussian (Zong & Porte-Agel 2020),ZongGaussianDeficit,WeightedSum,CrespoHernandez,none
+"Jensen, k = 0.04",NOJDeficit,SquaredSum,none,none

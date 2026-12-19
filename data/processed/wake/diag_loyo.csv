@@ -1,0 +1,25 @@
+spec,farm,baseline_without,loss_pct,ci_low,ci_high
+Main (no TenneT filter),Amrumbank West,none,5.445,3.426,7.529
+Main (no TenneT filter),Nordsee Ost,none,1.2,0.232,2.074
+Main (no TenneT filter),Amrumbank West,2017,5.321,2.863,7.709
+Main (no TenneT filter),Nordsee Ost,2017,1.199,0.155,2.12
+Main (no TenneT filter),Amrumbank West,2018,6.019,3.674,8.399
+Main (no TenneT filter),Nordsee Ost,2018,1.072,0.087,2.032
+Main (no TenneT filter),Amrumbank West,2019,5.06,2.779,7.309
+Main (no TenneT filter),Nordsee Ost,2019,1.413,0.393,2.352
+Main (no TenneT filter),Amrumbank West,2020,6.188,4.003,8.472
+Main (no TenneT filter),Nordsee Ost,2020,1.09,0.174,1.912
+Main (no TenneT filter),Amrumbank West,2021,4.76,2.632,6.935
+Main (no TenneT filter),Nordsee Ost,2021,1.229,0.194,2.214
+TenneT: connections of the four farms available,Amrumbank West,none,5.533,3.439,7.659
+TenneT: connections of the four farms available,Nordsee Ost,none,1.014,0.17,1.873
+TenneT: connections of the four farms available,Amrumbank West,2017,5.37,2.951,7.712
+TenneT: connections of the four farms available,Nordsee Ost,2017,1.01,0.133,2.049
+TenneT: connections of the four farms available,Amrumbank West,2018,5.855,3.681,8.133
+TenneT: connections of the four farms available,Nordsee Ost,2018,0.923,0.042,1.961
+TenneT: connections of the four farms available,Amrumbank West,2019,5.499,3.234,7.933
+TenneT: connections of the four farms available,Nordsee Ost,2019,1.094,0.239,2.014
+TenneT: connections of the four farms available,Amrumbank West,2020,6.214,3.965,8.457
+TenneT: connections of the four farms available,Nordsee Ost,2020,0.952,0.267,1.694
+TenneT: connections of the four farms available,Amrumbank West,2021,4.812,2.641,6.886
+TenneT: connections of the four farms available,Nordsee Ost,2021,1.064,0.199,2.095

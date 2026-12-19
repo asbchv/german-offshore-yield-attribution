@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this software and the version used in your analysis."
+title: "German Bight offshore wind yield attribution on open data, 2016–2026"
+type: software
+authors:
+  - family-names: Subachev
+    given-names: Aleksei
+    orcid: "https://orcid.org/0009-0003-9225-5165"
+    affiliation: "Independent Researcher, Germany"
+version: "1.0.0"
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/asbchv/german-offshore-yield-attribution"
+abstract: >-
+  Python code and result tables for analysing annual feed-in at German offshore grid nodes (2016–2025)
+  and estimating wake-associated losses near the Kaskasi farm from hourly observations through
+  20 October 2026, using only public data. The data sources have separate terms of use.
+keywords:
+  - offshore wind
+  - wake losses
+  - curtailment
+  - open data

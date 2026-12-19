@@ -1,0 +1,23 @@
+farm,reference,speed,d_wake_pct,d_ctrl_pct,excess_pct,wake_sector_energy_share,aep_loss_pct,aep_ci_low,aep_ci_high
+Amrumbank West,DanTysk + Sandbank,5-11 m/s,-23.8,2.88,-26.68,0.42,-11.1,,
+Amrumbank West,DanTysk + Sandbank,4-13 m/s,-18.52,0.23,-18.74,0.45,-8.43,,
+Amrumbank West,DanTysk + Sandbank,all speeds,-14.44,-2.8,-11.64,0.49,-5.68,-8.52,-2.18
+Amrumbank West,DanTysk,5-11 m/s,-23.97,2.78,-26.76,0.42,-11.17,,
+Amrumbank West,DanTysk,4-13 m/s,-18.92,0.53,-19.45,0.45,-8.78,,
+Amrumbank West,DanTysk,all speeds,-14.22,-1.94,-12.28,0.49,-6.01,-9.06,-3.18
+Amrumbank West,Sandbank,5-11 m/s,-24.32,2.6,-26.91,0.42,-11.18,,
+Amrumbank West,Sandbank,4-13 m/s,-19.01,-0.44,-18.57,0.45,-8.35,,
+Amrumbank West,Sandbank,all speeds,-15.38,-4.06,-11.31,0.49,-5.52,-9.35,-2.01
+Nordsee Ost,DanTysk + Sandbank,5-11 m/s,-25.21,-13.41,-11.8,0.18,-2.15,,
+Nordsee Ost,DanTysk + Sandbank,4-13 m/s,-24.12,-14.24,-9.88,0.16,-1.55,,
+Nordsee Ost,DanTysk + Sandbank,all speeds,-28.39,-16.1,-12.29,0.13,-1.65,-2.78,-0.72
+Nordsee Ost,DanTysk,5-11 m/s,-25.44,-13.51,-11.93,0.18,-2.15,,
+Nordsee Ost,DanTysk,4-13 m/s,-24.43,-14.67,-9.76,0.16,-1.52,,
+Nordsee Ost,DanTysk,all speeds,-28.07,-15.88,-12.2,0.13,-1.63,-2.82,-0.62
+Nordsee Ost,Sandbank,5-11 m/s,-25.06,-14.69,-10.37,0.18,-1.88,,
+Nordsee Ost,Sandbank,4-13 m/s,-23.86,-15.0,-8.86,0.16,-1.39,,
+Nordsee Ost,Sandbank,all speeds,-28.73,-17.21,-11.53,0.13,-1.54,-2.84,-0.35
+Amrumbank West,DanTysk + Sandbank,"all speeds, post incl. 2026",-14.92,-1.28,-13.64,0.49,-6.66,-9.81,-3.47
+Amrumbank West,DanTysk + Sandbank,"all speeds, 2026 only",-15.95,1.71,-17.66,0.49,-8.62,-13.39,-3.71
+Nordsee Ost,DanTysk + Sandbank,"all speeds, post incl. 2026",-24.83,-15.91,-8.92,0.13,-1.2,-2.25,-0.27
+Nordsee Ost,DanTysk + Sandbank,"all speeds, 2026 only",-15.57,-15.49,-0.07,0.13,-0.01,-1.42,1.7

@@ -1,0 +1,9 @@
+farm,variant,wake_deg,control_deg,loss_pct
+Amrumbank West,main,120 150 180 210 240,330 0 30 60,5.533358
+Amrumbank West,core,150 180 210,330 0 30 60,3.382331
+Amrumbank West,strict75,180 210,330 0 30 60,2.747189
+Amrumbank West,nonadjacent_controls,120 150 180 210 240,330 0 30,5.249073
+Nordsee Ost,main,330 0 30 60,120 150 180 210 240,1.013821
+Nordsee Ost,core,330 0 30,120 150 180 210 240,0.836173
+Nordsee Ost,strict75,0 30,120 150 180 210 240,0.590302
+Nordsee Ost,nonadjacent_controls,330 0 30 60,150 180 210,1.138419

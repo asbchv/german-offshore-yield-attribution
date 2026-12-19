@@ -1,0 +1,9 @@
+farm,sectors,after,loss_pct,ci_low_pct,ci_high_pct,expected_gwh_per_year,loss_gwh,loss_eur_m,ci_low_gwh,ci_low_eur_m,ci_high_gwh,ci_high_eur_m,interval
+Amrumbank West,main,2023-24 + 2026,5.533,3.0331,7.9973,1128.669,62.453,4.7929,34.2337,2.6272,90.263,6.9271,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Amrumbank West,main,2023-24,6.314,3.857,8.8952,1146.953,72.42,5.5578,44.238,3.395,102.0238,7.8296,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Amrumbank West,main,2026,3.393,-1.4543,8.0148,1086.861,36.881,2.8304,-15.8062,-1.213,87.1097,6.6851,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Amrumbank West,core,2023-24 + 2026,3.382,2.1244,4.8217,1128.669,38.175,2.9297,23.9774,1.8401,54.421,4.1765,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Nordsee Ost,main,2023-24 + 2026,1.014,0.2635,1.871,921.87,9.346,0.7172,2.4291,0.1864,17.2482,1.3237,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Nordsee Ost,main,2023-24,0.928,0.124,1.89,940.811,8.732,0.6701,1.1666,0.0895,17.7813,1.3646,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Nordsee Ost,main,2026,1.031,-0.3014,2.7806,878.559,9.06,0.6953,-2.648,-0.2032,24.4292,1.8748,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
+Nordsee Ost,core,2023-24 + 2026,0.836,0.198,1.4953,921.87,7.708,0.5915,1.8253,0.1401,13.7847,1.0579,"week-block bootstrap, curves refitted and cell weights resampled, conditional on clean-hour screening"
